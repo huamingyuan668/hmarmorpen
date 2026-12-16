@@ -112,3 +112,5 @@ src/main/resources/
 ## 许可证
 
 本项目使用 **GPL-3.0-only** 许可证，完整文本见 [LICENSE](LICENSE)。TaCZ Tweaks 本身使用 GPLv3，本模组通过 Mixin 修改其方块交互逻辑。
+
+Forge MDK 自带的许可证保留在 [LICENSE-FORGE.txt](LICENSE-FORGE.txt)。
