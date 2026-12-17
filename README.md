@@ -74,7 +74,7 @@
 
 1. 安装 TaCZ 与 TaCZ Tweaks。
 2. 将 `hmarmorpen-*.jar` 放入 `mods`。
-3. 将配套数据包 `huamingyuan_bullet_break` 放入 `saves/<存档>/datapacks/`，或放入 `config/openloader/data/`。
+3. 将配套数据包 [huamingyuan_bullet_break](https://github.com/huamingyuan668/huamingyuan_bullet_break) 放入 `saves/<存档>/datapacks/`，或放入 `config/openloader/data/`。
 4. 进入游戏后执行 `/reload`，或重启游戏。
 
 本模组需要搭配数据包使用：动态判定逻辑在 mod 里，枪械分组和基础方块列表由数据包提供。
